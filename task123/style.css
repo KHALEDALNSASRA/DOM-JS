@@ -1,0 +1,23 @@
+#title{
+
+   
+    border-radius: 10px;
+    width: fit-content;   
+    padding: 10px;
+    font-size: 40px;
+
+}
+div{
+    width: fit-content;
+    padding: 10px;
+    margin: 10px;
+    background-color: bisque;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+div p{
+    text-decoration: underline;
+}

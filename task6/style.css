@@ -1,0 +1,13 @@
+#box{
+    width:200px;
+    height:200px;
+    background:red;
+    animation: changeColor 2s infinite;
+    animation-play-state: paused;
+}
+
+@keyframes changeColor{
+    0%{background:red;}
+    50%{background:blue;}
+    100%{background:red;}
+}
